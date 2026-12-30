@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Villa Schwarzwald – Digitaler Concierge</title>
+</head>
+<body style="background-color: #121212; margin: 0; padding: 15px 10px;">
+
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 480px; margin: 0 auto; color: #F5F5F5;">
+
+  <div style="text-align: center; margin-bottom: 22px;">
+    <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 2.5px; color: #D4AF37; margin-bottom: 6px;">Digitaler Haus-Concierge</div>
+    <h1 style="font-size: 24px; font-weight: 700; margin: 0 0 4px 0; color: #FFFFFF; letter-spacing: 0.5px;">Villa Schwarzwald</h1>
+    <div style="font-size: 13px; color: #999999; margin-bottom: 18px;">Gaggenau · Murgtal & Rebland</div>
+
+    <div style="display: inline-flex; background: #1E1E1E; border: 1px solid #333; border-radius: 30px; padding: 4px; gap: 4px;">
+      <button id="btn-de" onclick="setLang('de')" style="background: #D4AF37; color: #121212; border: none; border-radius: 24px; padding: 7px 16px; font-size: 13px; font-weight: 700; cursor: pointer;">🇩🇪 DE</button>
+      <button id="btn-en" onclick="setLang('en')" style="background: transparent; color: #CCCCCC; border: none; border-radius: 24px; padding: 7px 16px; font-size: 13px; font-weight: 600; cursor: pointer;">🇬🇧 EN</button>
+      <button id="btn-fr" onclick="setLang('fr')" style="background: transparent; color: #CCCCCC; border: none; border-radius: 24px; padding: 7px 16px; font-size: 13px; font-weight: 600; cursor: pointer;">🇫🇷 FR</button>
+    </div>
+  </div>
+
+  <div id="audios-de" style="display: block;">
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 12px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">1. Herzliche Begrüßung & WLAN</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 12px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">2. Kaffeemaschine & Panorama-Sauna</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 12px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">3. Entspannte Abreise & Check-out</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 18px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">4. Drei Empfehlungen für die Region</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+  </div>
+
+  <div id="audios-en" style="display: none;">
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 12px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">1. Warm Welcome & Wi-Fi Access</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 12px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">2. Coffee Machine & Panoramic Sauna</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 12px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">3. Smooth Departure & Check-out</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 18px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">4. Three Regional Recommendations</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+  </div>
+
+  <div id="audios-fr" style="display: none;">
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 12px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">1. Bienvenue & Accès Wi-Fi</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 12px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">2. Machine à Café & Sauna Panoramique</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 12px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">3. Départ & Check-out</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+    <div style="background: #1E1E1E; border: 1px solid #2E2E2E; border-radius: 14px; padding: 15px; margin-bottom: 18px;">
+      <div style="font-size: 14px; font-weight: 600; color: #D4AF37; margin-bottom: 8px;">4. Trois Recommandations Régionales</div>
+      <audio controls preload="none" style="width: 100%; height: 38px;"><source src="https://githubusercontent.com" type="audio/mpeg"></audio>
+    </div>
+  </div>
+  <div style="background: #1E1E1E; border: 1px solid #D4AF37; border-radius: 14px; padding: 18px; margin-bottom: 16px;">
+    <div style="font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: #D4AF37; margin-bottom: 8px; font-weight: 600;">📶 Highspeed-WLAN</div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+      <span style="color: #AAAAAA; font-size: 14px;">Netzwerk:</span>
+      <span style="font-weight: 600; font-size: 15px;">Villa-Schwarzwald-Gast</span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+      <span style="color: #AAAAAA; font-size: 14px;">Passwort:</span>
+      <span id="wifi-pw" style="font-family: monospace; font-size: 16px; color: #D4AF37; font-weight: bold;">Schwarzwald2026!</span>
+    </div>
+    <button id="copy-btn" onclick="copyWifi()" style="width: 100%; background: #D4AF37; color: #121212; border: none; border-radius: 8px; padding: 12px; font-size: 15px; font-weight: 700; cursor: pointer;">Passwort kopieren</button>
+  </div>
+
+  <div style="background: #1E1E1E; border: 1px solid #333333; border-radius: 14px; padding: 18px; margin-bottom: 16px;">
+    <div style="font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: #D4AF37; margin-bottom: 12px; font-weight: 600;">🌲 Empfehlungen (Route starten)</div>
+    <div onclick="window.open('https://google.com')" style="cursor: pointer; background: #2A2A2A; border-radius: 10px; padding: 12px; margin-bottom: 10px; color: #FFFFFF; border-left: 3px solid #D4AF37;">
+      <div style="font-weight: 600; font-size: 15px;">1. Historische Yburg (Rebland) ↗</div>
+      <div style="font-size: 13px; color: #BBBBBB; margin-top: 2px;">Sonnenuntergang über der Rheinebene</div>
+    </div>
+    <div onclick="window.open('https://google.com')" style="cursor: pointer; background: #2A2A2A; border-radius: 10px; padding: 12px; margin-bottom: 10px; color: #FFFFFF; border-left: 3px solid #D4AF37;">
+      <div style="font-weight: 600; font-size: 15px;">2. Weinprobe in Varnhalt & Neuweier ↗</div>
+      <div style="font-size: 13px; color: #BBBBBB; margin-top: 2px;">Familiengeführte Weingüter (10 Min. Fahrt)</div>
+    </div>
+    <div onclick="window.open('https://google.com')" style="cursor: pointer; background: #2A2A2A; border-radius: 10px; padding: 12px; color: #FFFFFF; border-left: 3px solid #D4AF37;">
+      <div style="font-weight: 600; font-size: 15px;">3. Gernsbacher Sagenweg & Caracalla-Therme ↗</div>
+      <div style="font-size: 13px; color: #BBBBBB; margin-top: 2px;">Naturerlebnis & Thermal-Entspannung</div>
+    </div>
+  </div>
+
+  <div style="display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 20px;">
+    <button onclick="window.open('https://wa.me')" style="width: 100%; background: #25D366; color: #111111; border: none; font-weight: 700; padding: 13px; border-radius: 10px; font-size: 15px; cursor: pointer;">💬 Frage / Hilfe per WhatsApp</button>
+    <button onclick="window.open('https://google.com')" style="width: 100%; background: transparent; border: 1px solid #D4AF37; color: #D4AF37; font-weight: 600; padding: 12px; border-radius: 10px; font-size: 14px; cursor: pointer;">⭐⭐⭐⭐⭐ 5-Sterne Bewertung abgeben</button>
+  </div>
+
+  <div style="text-align: center; font-size: 11px; color: #666666;">Powered by Smart-Host Concierge · Gaggenau</div>
+</div>
+
+<script>
+function setLang(lang) {
+  document.querySelectorAll('audio').forEach(function(a) { a.pause(); });
+  ['de', 'en', 'fr'].forEach(function(l) {
+    document.getElementById('audios-' + l).style.display = (l === lang) ? 'block' : 'none';
+    var btn = document.getElementById('btn-' + l);
+    btn.style.background = (l === lang) ? '#D4AF37' : 'transparent';
+    btn.style.color = (l === lang) ? '#121212' : '#CCCCCC';
+  });
+}
+
+function copyWifi() {
+  var pw = document.getElementById("wifi-pw").innerText;
+  navigator.clipboard.writeText(pw);
+  var btn = document.getElementById("copy-btn");
+  btn.innerText = "Kopiert! ✓";
+  btn.style.background = "#4CAF50";
+  btn.style.color = "#FFFFFF";
+  setTimeout(function() {
+    btn.innerText = "Passwort kopieren";
+    btn.style.background = "#D4AF37";
+    btn.style.color = "#121212";
+  }, 3000);
+}
+</script>
+</body>
+</html>
