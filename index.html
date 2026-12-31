@@ -89,29 +89,74 @@
     </div>
     <button id="copy-btn" onclick="copyWifi()" style="width: 100%; background: #D4AF37; color: #121212; border: none; border-radius: 8px; padding: 12px; font-size: 15px; font-weight: 700; cursor: pointer;">Passwort kopieren</button>
   </div>
+  <div style="background: #1E1E1E; border: 1px solid #D4AF37; border-radius: 14px; padding: 18px; margin-bottom: 16px;">
+    <div style="font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: #D4AF37; margin-bottom: 8px; font-weight: 600;">📶 Highspeed-WLAN</div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px;">
+      <span style="color: #AAAAAA; font-size: 14px;">Netzwerk:</span>
+      <span style="font-weight: 600; font-size: 15px;">Villa-Schwarzwald-Gast</span>
+    </div>
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px;">
+      <span style="color: #AAAAAA; font-size: 14px;">Passwort:</span>
+      <span id="wifi-pw" style="font-family: monospace; font-size: 16px; color: #D4AF37; font-weight: bold;">Schwarzwald2026!</span>
+    </div>
+    <button id="copy-btn" onclick="copyWifi()" style="width: 100%; background: #D4AF37; color: #121212; border: none; border-radius: 8px; padding: 12px; font-size: 15px; font-weight: 700; cursor: pointer;">Passwort kopieren</button>
+  </div>
 
   <div style="background: #1E1E1E; border: 1px solid #333333; border-radius: 14px; padding: 18px; margin-bottom: 16px;">
-    <div style="font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: #D4AF37; margin-bottom: 12px; font-weight: 600;">🌲 Empfehlungen (Route starten)</div>
+    <div style="font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: #D4AF37; margin-bottom: 12px; font-weight: 600;">🌲 Empfehlungen (GPS-Navigation starten)</div>
+    
     <div onclick="window.open('https://google.com')" style="cursor: pointer; background: #2A2A2A; border-radius: 10px; padding: 12px; margin-bottom: 10px; color: #FFFFFF; border-left: 3px solid #D4AF37;">
       <div style="font-weight: 600; font-size: 15px;">1. Historische Yburg (Rebland) ↗</div>
       <div style="font-size: 13px; color: #BBBBBB; margin-top: 2px;">Sonnenuntergang über der Rheinebene</div>
     </div>
+
     <div onclick="window.open('https://google.com')" style="cursor: pointer; background: #2A2A2A; border-radius: 10px; padding: 12px; margin-bottom: 10px; color: #FFFFFF; border-left: 3px solid #D4AF37;">
       <div style="font-weight: 600; font-size: 15px;">2. Weinprobe in Varnhalt & Neuweier ↗</div>
       <div style="font-size: 13px; color: #BBBBBB; margin-top: 2px;">Familiengeführte Weingüter (10 Min. Fahrt)</div>
     </div>
-    <div onclick="window.open('https://google.com')" style="cursor: pointer; background: #2A2A2A; border-radius: 10px; padding: 12px; color: #FFFFFF; border-left: 3px solid #D4AF37;">
+
+    <div onclick="window.open('https://google.com')" style="cursor: pointer; background: #2A2A2A; border-radius: 10px; padding: 12px; margin-bottom: 10px; color: #FFFFFF; border-left: 3px solid #D4AF37;">
       <div style="font-weight: 600; font-size: 15px;">3. Gernsbacher Sagenweg & Caracalla-Therme ↗</div>
       <div style="font-size: 13px; color: #BBBBBB; margin-top: 2px;">Naturerlebnis & Thermal-Entspannung</div>
     </div>
+
+    <div onclick="window.open('https://kvv.de')" style="cursor: pointer; background: #2A2A2A; border-radius: 10px; padding: 12px; color: #FFFFFF; border-left: 3px solid #4CAF50;">
+      <div style="font-weight: 600; font-size: 15px;">🚆 Bus & S-Bahn (KVV / KONUS-Karte) ↗</div>
+      <div style="font-size: 13px; color: #BBBBBB; margin-top: 2px;">Kostenlos im Schwarzwald fahren · Fahrplan abrufen</div>
+    </div>
   </div>
 
-  <div style="display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 20px;">
+  <div style="background: #1E1E1E; border: 1px solid #333333; border-radius: 14px; padding: 18px; margin-bottom: 16px;">
+    <div style="font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: #D4AF37; margin-bottom: 12px; font-weight: 600;">📖 Haus- & Notfall-Lexikon (Antippen)</div>
+
+    <details style="background: #2A2A2A; border-radius: 10px; padding: 12px; margin-bottom: 8px; cursor: pointer;">
+      <summary style="font-weight: 600; font-size: 14px; color: #FFFFFF;">⚡ Sicherungskasten, Heizung & Technik</summary>
+      <div style="font-size: 13px; color: #CCCCCC; margin-top: 8px; line-height: 1.4;">Der Sicherungskasten befindet sich im Flur hinter dem Garderobenspiegel. Die Fußbodenheizung ist zentral geregelt; individuelle Anpassungen nehmen Sie über die Wandthermostate vor.</div>
+    </details>
+
+    <details style="background: #2A2A2A; border-radius: 10px; padding: 12px; margin-bottom: 8px; cursor: pointer;">
+      <summary style="font-weight: 600; font-size: 14px; color: #FFFFFF;">♻️ Mülltrennung & Entsorgung</summary>
+      <div style="font-size: 13px; color: #CCCCCC; margin-top: 8px; line-height: 1.4;">Unter der Küchenspüle finden Sie getrennte Behälter für Restmüll, Gelber Sack (Verpackungen) und Bio. Die großen Tonnen stehen rechts neben der Einfahrt.</div>
+    </details>
+
+    <details style="background: #2A2A2A; border-radius: 10px; padding: 12px; cursor: pointer;">
+      <summary style="font-weight: 600; font-size: 14px; color: #FF6B6B;">🚑 Notruf, Arzt & Apotheke (Gaggenau)</summary>
+      <div style="font-size: 13px; color: #CCCCCC; margin-top: 8px; line-height: 1.4;"><strong>Notruf / Feuerwehr:</strong> 112 · <strong>Polizei:</strong> 110<br><strong>Ärztlicher Bereitschaftsdienst:</strong> 116 117<br><strong>Klinikum Mittelbaden (Baden-Baden/Rastatt):</strong> 15 Min. Fahrzeit.</div>
+    </details>
+  </div>
+
+  <div style="display: grid; grid-template-columns: 1fr; gap: 10px; margin-bottom: 22px;">
     <button onclick="window.open('https://wa.me')" style="width: 100%; background: #25D366; color: #111111; border: none; font-weight: 700; padding: 13px; border-radius: 10px; font-size: 15px; cursor: pointer;">💬 Frage / Hilfe per WhatsApp</button>
     <button onclick="window.open('https://google.com')" style="width: 100%; background: transparent; border: 1px solid #D4AF37; color: #D4AF37; font-weight: 600; padding: 12px; border-radius: 10px; font-size: 14px; cursor: pointer;">⭐⭐⭐⭐⭐ 5-Sterne Bewertung abgeben</button>
   </div>
 
-  <div style="text-align: center; font-size: 11px; color: #666666;">Powered by Smart-Host Concierge · Gaggenau</div>
+  <div style="background: #181818; border: 1px dashed #D4AF37; border-radius: 12px; padding: 14px; text-align: center; margin-bottom: 14px;">
+    <div style="font-size: 12px; color: #D4AF37; font-weight: 600; margin-bottom: 4px;">✨ Demo-Ansicht für Gastgeber</div>
+    <div style="font-size: 12px; color: #BBBBBB; margin-bottom: 10px;">Möchten Sie diesen digitalen Concierge mit Ihrer eigenen Stimme für Ihre Ferienwohnung?</div>
+    <button onclick="window.open('https://wa.me')" style="background: #D4AF37; color: #121212; border: none; border-radius: 6px; padding: 8px 14px; font-size: 12px; font-weight: 700; cursor: pointer;">Jetzt unverbindlich anfragen</button>
+  </div>
+
+  <div style="text-align: center; font-size: 11px; color: #666666;">Smart-Host Concierge · 76571 Gaggenau · smart-host76@proton.me</div>
 </div>
 
 <script>
@@ -141,3 +186,4 @@ function copyWifi() {
 </script>
 </body>
 </html>
+
